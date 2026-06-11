@@ -1,0 +1,37 @@
+prompt1:
+
+Analyze the JavaScript code and perform basic modernization.
+
+Requirements:
+- Replace all var declarations with const or let.
+- Rename variables and functions with meaningful names.
+- Apply consistent indentation and formatting.
+- Remove unnecessary comments and dead code.
+- Use strict equality operators (=== and !==).
+- Preserve all existing functionality.
+- Explain the changes made.
+
+prompt2:
+Refactor this JavaScript code to improve maintainability and reduce duplication.
+
+Requirements:
+- Identify duplicate logic and create reusable helper functions.
+- Replace manual loops with filter(), map(), reduce(), find(), and sort() where appropriate.
+- Simplify conditional statements.
+- Improve function organization and readability.
+- Keep the same output and behavior.
+- Provide a summary of refactoring improvements.
+
+prompt 3:
+Convert this employee management application into production-quality code.
+
+Requirements:
+- Create an EmployeeManager class.
+- Move all employee-related operations into class methods.
+- Add JSDoc comments for all methods.
+- Implement proper error handling and input validation.
+- Follow SOLID and clean code principles where applicable.
+- Use modern ES6+ features.
+- Improve maintainability, scalability, and readability.
+- Preserve all existing functionality.
+- Generate a final professional version suitable for a real-world project.
